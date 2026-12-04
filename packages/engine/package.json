@@ -1,0 +1,40 @@
+{
+  "name": "@wcagbench/engine",
+  "version": "2.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Source-available WCAG 2.1/2.2 AA multi-layer browser discovery engine (free for personal use; commercial license required for commercial use)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.3",
+    "playwright": "1.65.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://wcagbench.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wcagbench/wcagbench-cli.git",
+    "directory": "packages/engine"
+  }
+}

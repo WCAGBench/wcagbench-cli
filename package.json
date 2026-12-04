@@ -1,0 +1,8 @@
+{
+  "name": "wcagbench-cli-monorepo",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "build": "pnpm -r build"
+  }
+}

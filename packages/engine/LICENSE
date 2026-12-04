@@ -1,0 +1,52 @@
+WCAGBench Source-Available Non-Commercial License v1.0
+Copyright (c) 2026 Anart, LLC (an Illinois LLC, 1 E Erie St Ste 525 PMB 200, Chicago, IL 60611). All rights reserved.
+
+DUAL LICENSE NOTICE
+This software (including the WCAGBench discovery engine, CLI, MCP server,
+benchmark fixtures, and related remediation prompts/models) is available under
+two licenses:
+
+  1. Free Personal & Non-Commercial License (below)
+  2. Paid Commercial License (required to commercialize, embed, resell,
+     white-label, or offer as a paid product or client service)
+
+1. PERMITTED FREE USE (PERSONAL & NON-COMMERCIAL)
+Permission is hereby granted, free of charge, to any individual or non-profit
+organization to view, copy, modify, and run this software solely for:
+  (a) Personal, educational, academic, or non-commercial websites and projects;
+  (b) Inspecting the source code, auditing your own personal site, or
+      reproducing WCAGBench benchmark results locally;
+  (c) Contributing pull requests or bug fixes back to the official repository.
+
+2. RESTRICTIONS (COMMERCIAL LICENSE REQUIRED)
+Without first purchasing a Commercial License from WCAGBench, you may NOT:
+  (a) Commercialize, sell, resell, sublicense, rent, lease, or distribute this
+      software or any derivative work as part of a commercial product, SaaS,
+      hosted scanning service, browser extension, or paid API;
+  (b) White-label or use the discovery engine, CLI, MCP server, or remediation
+      models/prompts to deliver paid client accessibility audits or recurring
+      agency compliance retainers (covered under a paid WCAGBench Agency plan or
+      Commercial Source License);
+  (c) Use this software, its rulesets, or its AI remediation outputs to train,
+      fine-tune, or distill a competing commercial accessibility product or
+      commercial machine learning model.
+
+3. COMMERCIAL LICENSING
+To obtain commercial rights:
+  - Agencies & multi-site commercial teams: Subscribe to a paid WCAGBench Agency
+    plan at https://wcagbench.com/agencies
+  - OEM / SaaS / embedding or commercializing the code or models: Purchase a
+    WCAGBench Commercial Source License via https://wcagbench.com/terms#license
+
+4. ATTRIBUTION & NOTICE
+Any copy or substantial portion of the software used under Section 1 must retain
+this copyright notice and license file intact.
+
+5. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
